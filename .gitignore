@@ -1,0 +1,20 @@
+
+# Private credentials
+.env
+
+# Virtual environment
+virenv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local databases and personal data
+/anora
+/community
+/alerts_log
+/user_profile
+
+# Editor settings
+.vscode/

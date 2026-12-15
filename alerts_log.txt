@@ -1,0 +1,12 @@
+{"time": "2026-04-16 20:48:09.982221", "movement": 5.410971940451965, "risk": "HIGH RISK \u2705", "location": {"lat": 0, "lon": 0}}
+{"time": "2026-04-16 20:49:56.960676", "movement": 2.049962483800482, "risk": "HIGH RISK \u2705", "location": {"lat": 12.67272, "lon": 78.6269}}
+{"time": "2026-04-16 21:10:01.242401", "movement": 3.9610411540241186, "risk": "HIGH RISK \u2705", "location": {"lat": 12.67272, "lon": 78.6269}}
+{"time": "2026-04-16 23:04:27.603247", "movement": 2.1888612387707624, "risk": "HIGH RISK \u26a0\ufe0f", "location": {"lat": 0, "lon": 0}}
+{"time": "2026-04-16 23:09:08.067480", "movement": 9.629174964663324, "risk": "HIGH RISK \u26a0\ufe0f", "location": {"lat": 12.67272, "lon": 78.6269}}
+{"time": "2026-04-16 23:16:47.781179", "movement": 1.7134307891108733, "risk": "HIGH RISK \u26a0\ufe0f", "location": {"lat": 12.67272, "lon": 78.6269}}
+{"time": "2026-04-17 07:18:45.900576", "movement": 11.758706533614209, "risk": "HIGH RISK \ud83d\udea8", "location": {"lat": 12.67272, "lon": 78.6269}}
+{"time": "2026-04-17 11:32:11.292392", "movement": 8.874953871629774, "risk": "HIGH RISK \ud83d\udea8", "location": {"lat": 12.65028, "lon": 78.6045}}
+{"time": "2026-04-17 11:41:46.357610", "movement": 1.9783417722954546, "risk": "HIGH RISK \ud83d\udea8", "location": {"lat": 12.65028, "lon": 78.60449}}
+{"time": "2026-04-17 11:50:51.688074", "movement": 2.80449712261513, "risk": "HIGH RISK \ud83d\udea8", "location": {"lat": 12.65028, "lon": 78.6045}}
+{"time": "2026-04-17 12:13:07.421732", "movement": 2.465908543703561, "risk": "HIGH RISK \ud83d\udea8", "location": {"lat": 12.65028, "lon": 78.6045}}
+{"time": "2026-04-17 12:38:39.413344", "movement": 3.9375812067458034, "risk": "HIGH RISK \ud83d\udea8", "location": {"lat": 12.65394, "lon": 78.60742}}

@@ -1,0 +1,7 @@
+streamlit
+pandas
+streamlit-autorefresh
+numpy
+scikit-learn
+requests
+pushbullet.py
