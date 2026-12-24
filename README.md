@@ -1,6 +1,9 @@
 # ANORA
 ANORA: A Context Aware, Predictive, and Privacy Preserving Intelligent Safety Framework with Primary Focus on Women and Vulnerable Individuals
 
+**🎥 Demo video (25 s):** [Watch on YouTube](https://youtube.com/shorts/Tdxc6Htlwl0)  
+The phone is shaken to simulate distress, the risk rises to HIGH, the 10-second "I AM SAFE" countdown runs out and a Pushbullet alert reaches the emergency contacts.
+
 ## Overview
 
 ANORA aims to identify potential safety risks by analysing user behaviour, smartphone sensor data, and environmental context. Unlike traditional safety applications that mainly depend on manual SOS activation, ANORA focuses on proactive distress detection and intelligent alert validation.
