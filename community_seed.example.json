@@ -1,0 +1,6 @@
+[
+    {"name": "Helper A", "email": "helper.a@example.com", "phone": "9000000001", "latitude": 12.9716, "longitude": 77.5946, "area": "Demo Area 1"},
+    {"name": "Helper B", "email": "helper.b@example.com", "phone": "9000000002", "latitude": 12.9750, "longitude": 77.6000, "area": "Demo Area 2"},
+    {"name": "Helper C", "email": "helper.c@example.com", "phone": "9000000003", "latitude": 12.9650, "longitude": 77.5900, "area": "Demo Area 3"},
+    {"name": "Helper Far", "email": "helper.far@example.com", "phone": "9000000004", "latitude": 13.1000, "longitude": 77.7000, "area": "Too far (ignored)"}
+]

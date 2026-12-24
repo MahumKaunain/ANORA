@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Real personal data - never commit
+community_seed.json
+user_profile.json
+alerts_log.txt
+*.db
+
+# Generated
+uba_model.pkl
+__pycache__/
+*.pyc
+.venv/
+venv/
