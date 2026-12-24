@@ -10,7 +10,7 @@ if not exist .env (
 if not exist community.db python database_setup.py
 
 start "ANORA server" python sensor_server.py
-start "ANORA portal" streamlit run anora_portal.py
+start "ANORA portal" python -m streamlit run anora_portal.py
 
 REM Optional: expose the server to the phone app
 REM start "ngrok" ngrok http 5000

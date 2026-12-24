@@ -80,7 +80,7 @@ def train_model():
 
 @app.route("/behavior", methods=["POST"])
 def behavior():
-    data = request.get_json(silent=True)
+    data = request.get_json(silent=True, force=True)
     if not data:
         return jsonify({"error": "No JSON data received"}), 400
 
