@@ -80,17 +80,7 @@ start_anora.bat       Starts server and portal on Windows
 - The Pushbullet token lives in `.env`, never in the code.
 - `.env`, the databases, the profile, the alert log and `community_seed.json` are in `.gitignore`. Never commit real names, phone numbers, emails or locations.
 
-## Project Status
-
-Academic final-year project prototype.
-
 ## Authors
 
 - Mahum Kaunain S
 - Zabiha Muskan K
-
-## Institution
-
-Priyadarshini Engineering College, Vaniyambadi
-
-Department of Computer Science and Engineering
